@@ -1,6 +1,6 @@
 +++
 title = 'Cheap(?) and easy(??) portfolio rebalancing'
-lastmod = 2026-10-29T16:11:00+00:00
+lastmod = 2026-11-29T18:11:00+00:00
 
 [params]
 id = 'tag:max@maxkapur.com,2026-05-27:posts/2026-09-30-cheap-easy-rebalancing'
@@ -71,7 +71,7 @@ the funds on offer, we have two "pure" funds that are easy to work with: Ex-US
 Fund for foreign equities, and Bond Fund for bonds. We also have a nearly pure
 US equity fund in US Tilt Equity. A bit of algebra shows that putting 7/9ths of
 our portfolio into US Tilt Equity will achieve our goal for US equities, and
-then we can split the remaining budget across the two pure to round the
+then we can split the remaining budget across the two pure funds to round the
 portfolio out:
 
 |             Fund|Current holding|Rebalanced holding|
@@ -179,8 +179,8 @@ The rest is [coding](https://github.com/maxkapur/portfolio_rebalancing). At
 that link, I implemented the integer program in Python using the
 [PySCIPOpt](https://pyscipopt.readthedocs.io/en/latest/index.html) bindings for
 the [SCIP](https://scipopt.org/) solver. [Pyomo](https://www.pyomo.org/) is the
-more popular Python library for this kind of work, but I thought the simplicity
-of PySCIPOpt was a better match to this task.
+more popular Python library for this kind of work, but I preferred the simplicity
+of PySCIPOpt for this task.
 
 My human-written code specifies the problem as above, solves it, and renders the
 results as Markdown tables that I pasted above.
