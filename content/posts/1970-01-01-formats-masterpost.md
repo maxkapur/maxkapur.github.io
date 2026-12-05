@@ -1,7 +1,7 @@
 +++
 title = "Formats masterpost"
 aliases = [ "/formatting/",]
-lastmod = 2026-06-28T11:09:09-05:00
+lastmod = 2026-12-05T11:07:25+00:00
 
 [params]
 hidden = true
@@ -153,10 +153,12 @@ def get_connection_parameters():
 
     return url, username, password
 
+
 def raise_an_error():
     x = 5
     if x > 4:
         raise ValueError(f"{x = } > 4")
+
 
 class ClassExample:
     """A docstring.
