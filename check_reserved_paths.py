@@ -1,8 +1,8 @@
 #!/usr/bin/env python
 """Check that Hugo build is free of collisions with reserved GitHub Pages paths.
 
-The main site is hosted at `maxkapur.com` via GitHub Pages, but I also have Pages
-set up for other repos, which automatically get mapped to paths like
+The main site is hosted at `maxkapur.com` via GitHub Pages, but I also have
+Pages set up for other repos, which automatically get mapped to paths like
 `maxkapur.com/jekyll-related`.
 
 This script queries the GitHub API to get any repos that have Pages configured,
