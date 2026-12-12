@@ -1,5 +1,6 @@
 +++
 title = 'My paltry GitHub'
+weight = 20
 
 [params]
 id = 'tag:max@maxkapur.com,2026-05-27:posts/2026-12-09-paltry-github'
