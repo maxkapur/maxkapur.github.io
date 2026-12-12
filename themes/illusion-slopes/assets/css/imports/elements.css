@@ -97,10 +97,10 @@ a {
   &,
   &:active,
   &:hover {
-    color: var(--brand-color-3);
+    color: var(--brand-green-3);
   }
   &:visited {
-    color: var(--brand-color-2);
+    color: var(--brand-purple-3);
   }
   /* <a> without href used for paginator button for current page */
   &:disabled,

@@ -29,8 +29,13 @@
   --background-secondary: #b7ccb7;
   --background-highlight: #fffff5;
 
-  --brand-color-2: #206020;
-  --brand-color-3: #008000;
+  /* Chosen by eye */
+  --brand-green-2: #206020;
+  --brand-green-3: #008000;
+
+  /* Different hue, same lightness and chroma as above via https://oklch.com/ */
+  --brand-purple-2: #6a3879;
+  --brand-purple-3: #913ea9;
 
   /* E.g. outline of header and footer */
   --line-a: 2px solid var(--background-secondary);
