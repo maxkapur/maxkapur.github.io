@@ -44,3 +44,21 @@
   --line-b1: 1px solid var(--text-secondary);
   --line-b2: 2px solid var(--text-secondary);
 }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Same colors as above with lightness tuned by hand */
+    --text-primary: white;
+    --text-secondary: oklch(0.51 0.03 248);
+
+    --background-primary: oklch(0.01 0.03 107);
+    --background-secondary: oklch(0.18 0.03 142);
+    --background-highlight: oklch(0.01 0.02 107);
+
+    --brand-green-2: oklch(0.56 0.12 142);
+    --brand-green-3: oklch(0.48 0.18 142);
+
+    --brand-purple-2: oklch(0.56 0.12 318);
+    --brand-purple-3: oklch(0.48 0.18 318);
+  }
+}
