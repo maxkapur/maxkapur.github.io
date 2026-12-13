@@ -22,20 +22,20 @@
   --horizontal-spacing-unit: 0.5rem; /* E.g. blockquote padding-left */
   --layout-spacing-unit: 32px; /* For layout of structural elements of the page as a whole*/
 
-  --text-primary: #000000;
-  --text-secondary: #546270;
+  --text-primary: black;
+  --text-secondary: oklch(0.49 0.03 248);
 
-  --background-primary: #ffffeb;
-  --background-secondary: #b7ccb7;
-  --background-highlight: #fffff5;
+  --background-primary: oklch(0.99 0.03 107);
+  --background-secondary: oklch(0.82 0.03 142);
+  --background-highlight: oklch(0.99 0.02 107);
 
   /* Chosen by eye */
-  --brand-green-2: #206020;
-  --brand-green-3: #008000;
+  --brand-green-2: oklch(0.44 0.12 142);
+  --brand-green-3: oklch(0.52 0.18 142);
 
   /* Different hue, same lightness and chroma as above via https://oklch.com/ */
-  --brand-purple-2: #6a3879;
-  --brand-purple-3: #913ea9;
+  --brand-purple-2: oklch(0.44 0.12 318);
+  --brand-purple-3: oklch(0.52 0.18 318);
 
   /* E.g. outline of header and footer */
   --line-a: 2px solid var(--background-secondary);
