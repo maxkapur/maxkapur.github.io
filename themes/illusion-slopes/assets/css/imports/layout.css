@@ -61,6 +61,6 @@ figure {
   figcaption {
     text-align: center;
     font-size: var(--font-size-5);
-    color: var(--text-secondary);
+    color: var(--brand-gray-2);
   }
 }

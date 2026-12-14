@@ -28,7 +28,7 @@ h1:has(+ p.subtitle) {
 }
 
 p.subtitle {
-  color: var(--text-secondary);
+  color: var(--brand-gray-2);
 }
 
 .smaller {
