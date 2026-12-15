@@ -9,32 +9,19 @@
   </hgroup>
   {{ partial "menu.html" (dict "menuID" "main" "page" .) -}}
   <div class="theme-option-wrapper">
-    <div>
-      <input
-        type="radio"
-        id="theme-option-system"
-        name="theme_option"
-        value="system"
-      />
-      <label class="theme-option-label" for="theme-option-system">System</label>
-    </div>
-    <div>
-      <input
-        type="radio"
-        id="theme-option-dark"
-        name="theme_option"
-        value="dark"
-      />
-      <label class="theme-option-label" for="theme-option-dark">Dark</label>
-    </div>
-    <div>
-      <input
-        type="radio"
-        id="theme-option-light"
-        name="theme_option"
-        value="light"
-      />
-      <label class="theme-option-label" for="theme-option-light">Light</label>
-    </div>
+    {{ $themes := collections.Slice "system" "dark" "light" -}}
+    {{ range $themes -}}
+      <div>
+        <input
+          type="radio"
+          id="theme-option-{{ . }}"
+          name="theme_option"
+          value="{{ . }}"
+        />
+        <label class="theme-option-label" for="theme-option-{{ . }}">
+          {{- title . -}}
+        </label>
+      </div>
+    {{ end -}}
   </div>
 </div>
