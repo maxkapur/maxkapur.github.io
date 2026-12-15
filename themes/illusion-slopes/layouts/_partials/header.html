@@ -9,12 +9,27 @@
   </hgroup>
   {{ partial "menu.html" (dict "menuID" "main" "page" .) -}}
   <div>
-    <label for="theme" hidden>Select theme</label>
-
-    <select name="theme" id="theme-selector">
-      <option value="system" selected>System</option>
-      <option value="dark">Dark</option>
-      <option value="light">Light</option>
-    </select>
+    <input
+      type="radio"
+      id="theme-option-system"
+      name="theme_option"
+      value="system"
+      selected
+    />
+    <label for="theme-option-system">System</label>
+    <input
+      type="radio"
+      id="theme-option-dark"
+      name="theme_option"
+      value="dark"
+    />
+    <label for="theme-option-dark">Dark</label>
+    <input
+      type="radio"
+      id="theme-option-light"
+      name="theme_option"
+      value="light"
+    />
+    <label for="theme-option-light">Light</label>
   </div>
 </div>
