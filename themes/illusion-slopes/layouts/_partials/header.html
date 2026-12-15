@@ -8,4 +8,13 @@
     {{ end -}}
   </hgroup>
   {{ partial "menu.html" (dict "menuID" "main" "page" .) -}}
+  <div>
+    <label for="theme" hidden>Select theme</label>
+
+    <select name="theme" id="theme-selector">
+      <option value="system" selected>System</option>
+      <option value="dark">Dark</option>
+      <option value="light">Light</option>
+    </select>
+  </div>
 </div>
