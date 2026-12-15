@@ -8,27 +8,33 @@
     {{ end -}}
   </hgroup>
   {{ partial "menu.html" (dict "menuID" "main" "page" .) -}}
-  <div>
-    <input
-      type="radio"
-      id="theme-option-system"
-      name="theme_option"
-      value="system"
-    />
-    <label for="theme-option-system">System</label>
-    <input
-      type="radio"
-      id="theme-option-dark"
-      name="theme_option"
-      value="dark"
-    />
-    <label for="theme-option-dark">Dark</label>
-    <input
-      type="radio"
-      id="theme-option-light"
-      name="theme_option"
-      value="light"
-    />
-    <label for="theme-option-light">Light</label>
+  <div class="theme-option-wrapper">
+    <div>
+      <input
+        type="radio"
+        id="theme-option-system"
+        name="theme_option"
+        value="system"
+      />
+      <label class="theme-option-label" for="theme-option-system">System</label>
+    </div>
+    <div>
+      <input
+        type="radio"
+        id="theme-option-dark"
+        name="theme_option"
+        value="dark"
+      />
+      <label class="theme-option-label" for="theme-option-dark">Dark</label>
+    </div>
+    <div>
+      <input
+        type="radio"
+        id="theme-option-light"
+        name="theme_option"
+        value="light"
+      />
+      <label class="theme-option-label" for="theme-option-light">Light</label>
+    </div>
   </div>
 </div>
