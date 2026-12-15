@@ -23,6 +23,15 @@ body {
   }
 }
 
+select#theme-selector {
+  display: contents;
+
+  option {
+    visibility: visible;
+    display: block;
+  }
+}
+
 .footer-menu-wrapper {
   display: flex;
   justify-content: space-between;
