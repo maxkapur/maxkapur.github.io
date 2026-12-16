@@ -28,7 +28,7 @@ Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam ipsa ducimus la
   src="../2020-04-16-accidental-signals/number-of-degrees.png"
   alt="A graph showing the number of college degrees granted in various fields of study between the years 2000 and 2017. The number of degrees granted in health professions and related programs and business has increased steadily, wile the number in the social sciences and history has increased before beginning to drop."
   caption="(National Center for Education Statistics, [Undergraduate Degree Fields](https://nces.ed.gov/programs/coe/indicator_cta.asp))"
-  class="squareborder"
+  class="light-bg squareborder"
 >}}
 
 What a figure!

@@ -34,3 +34,9 @@ p.subtitle {
 .smaller {
   font-size: var(--font-size-5);
 }
+
+/* An image with transparent features/dark text that requires a light background
+even in dark mode */
+.light-bg {
+  background-color: light-dark(transparent, var(--brand-gray-1));
+}
