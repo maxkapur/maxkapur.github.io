@@ -40,3 +40,11 @@ even in dark mode */
 .light-bg {
   background-color: light-dark(transparent, var(--brand-gray-1));
 }
+
+/* Legacy image classes from Jekyll site; consider grep and remove" */
+
+/* Image with restricted max-width */
+/* .compact {} */
+
+/* Image that needs a square border (e.g. a graph); others had rounded corners */
+/* .squareborder {} */
