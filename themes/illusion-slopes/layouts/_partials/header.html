@@ -8,7 +8,7 @@
     {{ end -}}
   </hgroup>
   {{ partial "menu.html" (dict "menuID" "main" "page" .) -}}
-  <div class="theme-option-wrapper">
+  <div class="theme-option-wrapper smaller">
     {{ $themes := collections.Slice "system" "dark" "light" -}}
     {{ range $themes -}}
       <div>

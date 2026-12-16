@@ -25,16 +25,10 @@ body {
 
 .theme-option-wrapper {
   display: flex;
-  flex-direction: row;
   gap: var(--horizontal-spacing-unit);
-  font-size: var(--font-size-5);
 
-  .theme-option-label {
-    /* display: inline-block; */
-
-    input:checked + & {
-      font-weight: bold;
-    }
+  input:checked + .theme-option-label {
+    font-weight: bold;
   }
 }
 
