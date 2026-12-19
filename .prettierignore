@@ -6,4 +6,5 @@
 !*.json
 !*.jsonc
 !*.xml
+!*.yml
 themes/illusion-slopes/assets/fonts/ibm*
