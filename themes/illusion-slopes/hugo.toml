@@ -4,6 +4,7 @@ title = 'My New Hugo Project'
 
 [params]
 homepagePostCount = 4  # List this many recent & promoted posts on the homepage
+paginateEvery = 5  # Number of posts per page in section pagination
 
 [mediaTypes]
   [mediaTypes.'application/atom+xml']
