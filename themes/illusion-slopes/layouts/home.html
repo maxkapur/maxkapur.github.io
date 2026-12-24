@@ -6,7 +6,7 @@
       <ul>
         {{ $posts := where site.RegularPages "Section" "posts" }}
         {{ $posts := where $posts "Params.hidden" "ne" true }}
-        {{ range $posts.ByDate.Reverse | first 5 }}
+        {{ range $posts.ByDate.Reverse | first site.Params.HomepagePostCount }}
           {{ $dateMachine := .Date |
             time.Format "2006-01-02T15:04:05-07:00"
           -}}
@@ -21,6 +21,27 @@
           </li>
         {{ end }}
       </ul>
+      {{ $promoted := where site.RegularPages "Params.promotedAt" "ne" nil }}
+      {{ $promoted = sort $promoted "Params.promotedAt" "desc" }}
+      {{ if $promoted }}
+        <p><strong>Selections from the archive:</strong></p>
+        <ul>
+          {{ range $promoted | first site.Params.HomepagePostCount }}
+            {{ $dateMachine := .Date |
+              time.Format "2006-01-02T15:04:05-07:00"
+            -}}
+            {{ $dateHuman := .Date |
+              time.Format ":date_long"
+            -}}
+            <li>
+              <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              <span class="smaller">
+                (<time datetime="{{ $dateMachine }}">{{- $dateHuman -}}</time>)
+              </span>
+            </li>
+          {{ end }}
+        </ul>
+      {{ end }}
     </section>
   </div>
 {{ end }}

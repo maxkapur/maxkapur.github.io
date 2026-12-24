@@ -2,6 +2,9 @@ baseURL = 'https://example.org/'
 locale = 'en-US'
 title = 'My New Hugo Project'
 
+[params]
+homepagePostCount = 4  # List this many recent & promoted posts on the homepage
+
 [mediaTypes]
   [mediaTypes.'application/atom+xml']
     suffixes = ['xml']
