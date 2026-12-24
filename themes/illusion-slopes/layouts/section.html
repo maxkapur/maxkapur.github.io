@@ -6,7 +6,7 @@
     </header>
 
     {{ $pages := .Pages.ByDate.Reverse }}
-    {{ $paginator := .Paginate $pages 5 }}
+    {{ $paginator := .Paginate $pages site.Params.paginateEvery }}
 
     {{ range $paginator.Pages }}
       <article class="section-item vertical-spacing">
