@@ -6,7 +6,7 @@
       <ul>
         {{ $posts := where site.RegularPages "Section" "posts" }}
         {{ $posts := where $posts "Params.hidden" "ne" true }}
-        {{ range $posts.ByDate.Reverse | first 5 }}
+        {{ range $posts.ByDate.Reverse | first site.Params.HomepagePostCount }}
           {{ $dateMachine := .Date |
             time.Format "2006-01-02T15:04:05-07:00"
           -}}
@@ -26,7 +26,7 @@
       {{ if $promoted }}
         <p><strong>Selections from the archive:</strong></p>
         <ul>
-          {{ range $promoted | first 5 }}
+          {{ range $promoted | first site.Params.HomepagePostCount }}
             {{ $dateMachine := .Date |
               time.Format "2006-01-02T15:04:05-07:00"
             -}}
