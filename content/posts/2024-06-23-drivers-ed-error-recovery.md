@@ -5,6 +5,7 @@ summary = "I live near a one-way street, and drivers keep turning into it the wr
 
 [params]
 id = "https://maxkapur.com/2024/06/23/drivers-ed-error-recovery"
+promotedAt = 2026-12-24T17:44:29+00:00
 +++
 
 I live near a one-way street, and drivers keep turning into it the wrong way by

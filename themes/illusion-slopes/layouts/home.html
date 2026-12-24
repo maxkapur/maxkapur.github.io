@@ -21,6 +21,27 @@
           </li>
         {{ end }}
       </ul>
+      {{ $promoted := where site.RegularPages "Params.promotedAt" "ne" nil }}
+      {{ $promoted = sort $promoted "Params.promotedAt" "desc" }}
+      {{ if $promoted }}
+        <p><strong>Selections from the archive:</strong></p>
+        <ul>
+          {{ range $promoted | first 5 }}
+            {{ $dateMachine := .Date |
+              time.Format "2006-01-02T15:04:05-07:00"
+            -}}
+            {{ $dateHuman := .Date |
+              time.Format ":date_long"
+            -}}
+            <li>
+              <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              <span class="smaller">
+                (<time datetime="{{ $dateMachine }}">{{- $dateHuman -}}</time>)
+              </span>
+            </li>
+          {{ end }}
+        </ul>
+      {{ end }}
     </section>
   </div>
 {{ end }}

@@ -4,6 +4,7 @@ aliases = [ "/2018/08/25/a-thing-here.html",]
 
 [params]
 id = "https://maxkapur.com/2018/08/25/a-thing-here"
+promotedAt = 2026-12-24T17:27:34+00:00
 +++
 
 They say that major lifestyle changes—even positive ones, like starting a new
