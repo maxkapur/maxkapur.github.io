@@ -1,13 +1,13 @@
 body {
-  color: var(--text-primary);
-  background-color: var(--background-primary);
+  color: var(--brand-gray-1);
+  background-color: var(--brand-yellow-4);
   font-family: var(--base-font-family);
 }
 
 /* Global header and footer */
 .body-header,
 .body-footer {
-  background-color: var(--background-highlight);
+  background-color: var(--brand-yellow-5);
   padding-top: var(--layout-spacing-unit);
   padding-bottom: var(--layout-spacing-unit);
 
@@ -20,6 +20,15 @@ body {
   }
   &.body-header {
     border-bottom: var(--line-a);
+  }
+}
+
+.theme-option-wrapper {
+  display: flex;
+  gap: var(--horizontal-spacing-unit);
+
+  input:checked + .theme-option-label {
+    font-weight: bold;
   }
 }
 
@@ -110,11 +119,11 @@ a {
 }
 
 table {
-  background-color: var(--background-highlight);
+  background-color: var(--brand-yellow-5);
   border: var(--line-b1);
   thead {
     border-bottom: var(--line-b2);
-    background-color: var(--background-secondary);
+    background-color: var(--brand-green-5);
   }
   th,
   td {

@@ -28,9 +28,23 @@ h1:has(+ p.subtitle) {
 }
 
 p.subtitle {
-  color: var(--text-secondary);
+  color: var(--brand-gray-2);
 }
 
 .smaller {
   font-size: var(--font-size-5);
 }
+
+/* An image with transparent features/dark text that requires a light background
+even in dark mode */
+.light-bg {
+  background-color: light-dark(transparent, var(--brand-gray-1));
+}
+
+/* Legacy image classes from Jekyll site; consider grep and remove" */
+
+/* Image with restricted max-width */
+/* .compact {} */
+
+/* Image that needs a square border (e.g. a graph); others had rounded corners */
+/* .squareborder {} */
