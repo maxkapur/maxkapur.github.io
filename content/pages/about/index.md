@@ -12,13 +12,12 @@ id = "tag:max@maxkapur.com,2026-05-27:pages/About"
 
 Illusion Slopes is a personal website.
 
-Why have a personal website? I've revised my goals for this website more times
-than I can count. Sometimes, the purpose of my website is to cultivate a
-professional image. Other times, Illusion Slopes is a place to be myself and
-write about anything *other* than work. And on yet other days, it's a tech
-cauldron—a space where I practice new programming concepts, tighten my version
-control system, or play at web design, and neglect to write any new posts at
-all.
+Why have a personal website? I've revised my goals for this project more times
+than I can count. Sometimes, the purpose is to cultivate a professional image.
+Other times, Illusion Slopes is a place to be myself and write about anything
+*other* than work. And at yet other times, it's a tech cauldron—a space where I
+practice new programming concepts, tighten my version control system, or play at
+web design and neglect to write any new posts at all.
 
 In other words, I can't promise much in terms of consistency or regularity. But
 generally, when I write, I write about these topics:
