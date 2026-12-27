@@ -15,7 +15,7 @@ Hiring managers’ preference for specialists is widely known. So, smart people,
   src="number-of-degrees.png"
   alt="A graph showing the number of college degrees granted in various fields of study between the years 2000 and 2017. The number of degrees granted in health professions and related programs and business has increased steadily, wile the number in the social sciences and history has increased before beginning to drop."
   caption="(National Center for Education Statistics, [Undergraduate Degree Fields](https://nces.ed.gov/programs/coe/indicator_cta.asp))"
-  class="squareborder"
+  class="light-bg squareborder"
 >}}
 
 Nothing in this argument depends on the skills actually conferred by a given degree program or the skills actually required by an employer. A tech company needs managers and product designers just as much as it needs engineers, but positions in management and product design are typically reserved as rewards for distinguished engineers rather than handed out to people who majored in management or design. This is because a coder’s science degree(s), plus a few years of demonstrated commitment to the company, signals greater potential for success in the new role than some stranger’s design credential, which may relate more to the job but is also easier to obtain.
