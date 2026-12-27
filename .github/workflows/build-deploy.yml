@@ -32,6 +32,8 @@ jobs:
       - name: Lint
         shell: *nix_shell
         run: ./lint.sh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Build site
         shell: *nix_shell
