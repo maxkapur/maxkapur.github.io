@@ -25,6 +25,7 @@ def main():
 
     print("Querying GitHub API for reserved paths")
     response = requests.get(f"https://api.github.com/users/{GH_USERNAME}/repos")
+    response.raise_for_status()
     pages_names = [entry["name"] for entry in response.json() if entry.get("has_pages")]
 
     print(
