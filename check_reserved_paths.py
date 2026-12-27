@@ -11,11 +11,14 @@ paths.
 """
 
 import argparse
+import warnings
+from os import getenv
 from pathlib import Path
 
 import requests
 
 GH_USERNAME = "maxkapur"
+GH_TOKEN = getenv("GH_TOKEN")
 
 
 def main():
@@ -24,7 +27,14 @@ def main():
         raise FileNotFoundError(sentinel)
 
     print("Querying GitHub API for reserved paths")
-    response = requests.get(f"https://api.github.com/users/{GH_USERNAME}/repos")
+    if GH_TOKEN:
+        headers = {"Authorization": f"Bearer {GH_TOKEN}"}
+    else:
+        warnings.warn("GH_TOKEN not set; sending unauthenticated request to GitHub API")
+        headers = {}
+    response = requests.get(
+        f"https://api.github.com/users/{GH_USERNAME}/repos", headers=headers
+    )
     response.raise_for_status()
     pages_names = [entry["name"] for entry in response.json() if entry.get("has_pages")]
 
