@@ -35,6 +35,9 @@
             -}}
             <li>
               <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
+              {{- if .Params.PromotedBecause -}}
+                &mdash;{{- .Params.PromotedBecause -}}
+              {{- end -}}
               <span class="smaller">
                 (<time datetime="{{ $dateMachine }}">{{- $dateHuman -}}</time>)
               </span>

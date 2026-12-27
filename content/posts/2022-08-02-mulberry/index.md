@@ -4,6 +4,8 @@ aliases = [ "/2022/08/02/mulberry.html",]
 
 [params]
 id = "https://maxkapur.com/2022/08/02/mulberry"
+promotedAt = 2026-12-27T15:19:35+00:00
+promotedBecause = "rewritten in TypeScript"
 +++
 
 I recently created [Mulberry](https://maxkapur.com/mulberry), a web app students
